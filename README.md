@@ -312,5 +312,6 @@ I regularly update this repository with new LeetCode solutions as I continue my 
 ## Database
 |  |
 | ------- |
+| [0584-find-customer-referee](https://github.com/natasha-81/LeetCode/tree/master/0584-find-customer-referee) |
 | [1757-recyclable-and-low-fat-products](https://github.com/natasha-81/LeetCode/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
